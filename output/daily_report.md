@@ -2,7 +2,7 @@
 
 **DEGRADED**
 
-執行時間 UTC：2026-12-01T11:50:57+00:00。評分為保守規則估計，所有分數 0–5；total 為五項平均。
+執行時間 UTC：2026-12-02T18:13:55+00:00。評分為保守規則估計，所有分數 0–5；total 為五項平均。
 
 [查看目前最佳候選（含 SEEN，只讀預覽）](preview/daily_report.md)
 
@@ -49,7 +49,8 @@ DEGRADED
 - HN / looking for alternative: OK, 0 demand posts / 30 recent hits; source noise removed: 30
 - WWR RSS: FAILED (ValueError)
 - UK Contracts Finder: OK, 0 eligible source records (bounded, no pagination)
-- GitHub public issues: raw=40; eligible=0; failures=0
+- GitHub public issues: FAILED (HTTPError)
+- GitHub public issues: raw=24; eligible=0; failures=1
 - GitHub Issues: OK, 0 trusted intake records; 0 pending
 - Processed unique: 0; malformed skipped: 0
 

@@ -25,7 +25,8 @@ Exactly one primary outcome per record; NOT_REJECTED means queued. Content/scope
 - HN / looking for alternative: OK, 0 demand posts / 30 recent hits; source noise removed: 30
 - WWR RSS: FAILED (ValueError)
 - UK Contracts Finder: OK, 0 eligible source records (bounded, no pagination)
-- GitHub public issues: raw=40; eligible=0; failures=0
+- GitHub public issues: FAILED (HTTPError)
+- GitHub public issues: raw=24; eligible=0; failures=1
 - GitHub Issues: OK, 0 trusted intake records; 0 pending
 - Processed unique: 0; malformed skipped: 0
 
