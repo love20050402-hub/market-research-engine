@@ -13,6 +13,7 @@ Exactly one primary outcome per record; NOT_REJECTED means queued. Content/scope
 - BELOW_ACTIONABILITY_GATE: 1
 - NO_COMMERCIAL_SIGNAL: 1
 - SOLO_FIT_UNPROVEN: 1
+- SEEN_OR_EXPIRED: 1
 - NO_QUALIFIED_ACTION_ROUTE_OR_CLUSTER: 1
 
 ## Source health
@@ -28,7 +29,8 @@ Exactly one primary outcome per record; NOT_REJECTED means queued. Content/scope
 - HN / looking for alternative: OK, 0 demand posts / 30 recent hits; source noise removed: 30
 - WWR RSS: FAILED (ValueError)
 - UK Contracts Finder: OK, 0 eligible source records (bounded, no pagination)
-- GitHub public issues: raw=39; eligible=0; failures=0
+- GitHub public issues: FAILED (HTTPError)
+- GitHub public issues: raw=31; eligible=0; failures=1
 - GitHub Issues: OK, 0 trusted intake records; 0 pending
 - Processed unique: 1; malformed skipped: 0
 
@@ -36,4 +38,4 @@ Exactly one primary outcome per record; NOT_REJECTED means queued. Content/scope
 
 | URL | Primary | Secondary |
 | --- | --- | --- |
-| https://news.ycombinator.com/item?id=50749133 | NO_CONCRETE_BUYER_OR_USER_NEED | BELOW_ACTIONABILITY_GATE, NO_COMMERCIAL_SIGNAL, SOLO_FIT_UNPROVEN, NO_QUALIFIED_ACTION_ROUTE_OR_CLUSTER |
+| https://news.ycombinator.com/item?id=50749133 | NO_CONCRETE_BUYER_OR_USER_NEED | BELOW_ACTIONABILITY_GATE, NO_COMMERCIAL_SIGNAL, SOLO_FIT_UNPROVEN, SEEN_OR_EXPIRED, NO_QUALIFIED_ACTION_ROUTE_OR_CLUSTER |
