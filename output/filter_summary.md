@@ -12,6 +12,7 @@ Exactly one primary outcome per record; NOT_REJECTED means queued. Content/scope
 
 - NO_COMMERCIAL_SIGNAL: 1
 - SOLO_FIT_UNPROVEN: 1
+- SEEN_OR_EXPIRED: 1
 - NO_QUALIFIED_ACTION_ROUTE_OR_CLUSTER: 1
 
 ## Source health
@@ -35,4 +36,4 @@ Exactly one primary outcome per record; NOT_REJECTED means queued. Content/scope
 
 | URL | Primary | Secondary |
 | --- | --- | --- |
-| https://news.ycombinator.com/item?id=50797285 | BELOW_ACTIONABILITY_GATE | NO_COMMERCIAL_SIGNAL, SOLO_FIT_UNPROVEN, NO_QUALIFIED_ACTION_ROUTE_OR_CLUSTER |
+| https://news.ycombinator.com/item?id=50797285 | BELOW_ACTIONABILITY_GATE | NO_COMMERCIAL_SIGNAL, SOLO_FIT_UNPROVEN, SEEN_OR_EXPIRED, NO_QUALIFIED_ACTION_ROUTE_OR_CLUSTER |
