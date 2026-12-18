@@ -12,9 +12,9 @@ Exactly one primary outcome per record; NOT_REJECTED means queued. Content/scope
 
 - BELOW_ACTIONABILITY_GATE: 3
 - SOLO_FIT_UNPROVEN: 3
+- SEEN_OR_EXPIRED: 3
 - NO_QUALIFIED_ACTION_ROUTE_OR_CLUSTER: 3
 - NO_CONCRETE_BUYER_OR_USER_NEED: 2
-- SEEN_OR_EXPIRED: 2
 - NO_COMMERCIAL_SIGNAL: 1
 
 ## Source health
@@ -39,5 +39,5 @@ Exactly one primary outcome per record; NOT_REJECTED means queued. Content/scope
 | URL | Primary | Secondary |
 | --- | --- | --- |
 | https://weworkremotely.com/remote-jobs/oasis-marketing-solutions-healthcare-sales-specialist | ROLE_NOT_SCOPED_SERVICE | NO_CONCRETE_BUYER_OR_USER_NEED, BELOW_ACTIONABILITY_GATE, NO_COMMERCIAL_SIGNAL, SOLO_FIT_UNPROVEN, SEEN_OR_EXPIRED, NO_QUALIFIED_ACTION_ROUTE_OR_CLUSTER |
-| https://weworkremotely.com/remote-jobs/working-solutions-intuit-turbotax-customer-support-representative-us-remote | ROLE_NOT_SCOPED_SERVICE | NO_CONCRETE_BUYER_OR_USER_NEED, BELOW_ACTIONABILITY_GATE, SOLO_FIT_UNPROVEN, NO_QUALIFIED_ACTION_ROUTE_OR_CLUSTER |
+| https://weworkremotely.com/remote-jobs/working-solutions-intuit-turbotax-customer-support-representative-us-remote | ROLE_NOT_SCOPED_SERVICE | NO_CONCRETE_BUYER_OR_USER_NEED, BELOW_ACTIONABILITY_GATE, SOLO_FIT_UNPROVEN, SEEN_OR_EXPIRED, NO_QUALIFIED_ACTION_ROUTE_OR_CLUSTER |
 | https://weworkremotely.com/remote-jobs/necsws-senior-service-designer-12-week-contract | ROLE_NOT_SCOPED_SERVICE | BELOW_ACTIONABILITY_GATE, SOLO_FIT_UNPROVEN, SEEN_OR_EXPIRED, NO_QUALIFIED_ACTION_ROUTE_OR_CLUSTER |
