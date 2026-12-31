@@ -5,7 +5,8 @@ Exactly one primary outcome per record; NOT_REJECTED means queued. Content/scope
 
 ## Primary reasons (exclusive)
 
-- ROLE_NOT_SCOPED_SERVICE: 6
+- ROLE_NOT_SCOPED_SERVICE: 5
+- SCOPE_TOO_LARGE: 1
 - TOTAL: 6
 
 ## Secondary reasons (overlapping)
@@ -13,9 +14,10 @@ Exactly one primary outcome per record; NOT_REJECTED means queued. Content/scope
 - NO_CONCRETE_BUYER_OR_USER_NEED: 6
 - BELOW_ACTIONABILITY_GATE: 6
 - SOLO_FIT_UNPROVEN: 6
-- SEEN_OR_EXPIRED: 6
 - NO_QUALIFIED_ACTION_ROUTE_OR_CLUSTER: 6
 - NO_COMMERCIAL_SIGNAL: 5
+- SEEN_OR_EXPIRED: 5
+- ROLE_NOT_SCOPED_SERVICE: 1
 
 ## Source health
 
@@ -38,7 +40,7 @@ Exactly one primary outcome per record; NOT_REJECTED means queued. Content/scope
 
 | URL | Primary | Secondary |
 | --- | --- | --- |
-| https://weworkremotely.com/remote-jobs/oasis-marketing-solutions-healthcare-sales-specialist | ROLE_NOT_SCOPED_SERVICE | NO_CONCRETE_BUYER_OR_USER_NEED, BELOW_ACTIONABILITY_GATE, NO_COMMERCIAL_SIGNAL, SOLO_FIT_UNPROVEN, SEEN_OR_EXPIRED, NO_QUALIFIED_ACTION_ROUTE_OR_CLUSTER |
+| https://weworkremotely.com/remote-jobs/modsquad-basque-euskara-english-remote-customer-support-phone-email | SCOPE_TOO_LARGE | ROLE_NOT_SCOPED_SERVICE, NO_CONCRETE_BUYER_OR_USER_NEED, BELOW_ACTIONABILITY_GATE, NO_COMMERCIAL_SIGNAL, SOLO_FIT_UNPROVEN, NO_QUALIFIED_ACTION_ROUTE_OR_CLUSTER |
 | https://weworkremotely.com/remote-jobs/lessonface-pbc-marketing-contractor | ROLE_NOT_SCOPED_SERVICE | NO_CONCRETE_BUYER_OR_USER_NEED, BELOW_ACTIONABILITY_GATE, NO_COMMERCIAL_SIGNAL, SOLO_FIT_UNPROVEN, SEEN_OR_EXPIRED, NO_QUALIFIED_ACTION_ROUTE_OR_CLUSTER |
 | https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract | ROLE_NOT_SCOPED_SERVICE | NO_CONCRETE_BUYER_OR_USER_NEED, BELOW_ACTIONABILITY_GATE, NO_COMMERCIAL_SIGNAL, SOLO_FIT_UNPROVEN, SEEN_OR_EXPIRED, NO_QUALIFIED_ACTION_ROUTE_OR_CLUSTER |
 | https://weworkremotely.com/remote-jobs/working-solutions-intuit-turbotax-customer-support-representative-us-remote | ROLE_NOT_SCOPED_SERVICE | NO_CONCRETE_BUYER_OR_USER_NEED, BELOW_ACTIONABILITY_GATE, SOLO_FIT_UNPROVEN, SEEN_OR_EXPIRED, NO_QUALIFIED_ACTION_ROUTE_OR_CLUSTER |
